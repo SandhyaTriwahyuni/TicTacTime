@@ -1,0 +1,411 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d8cd51ab5cc356a4e8db8e1405c9007b, type: 3}
+  m_Name: BankSoal
+  m_EditorClassIdentifier: 
+  daftarSoal:
+  - jenis: 0
+    jam: 1
+    menit: 20
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 2
+    menit: 30
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 12
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 5
+    menit: 15
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 10
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 4
+    menit: 50
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 7
+    menit: 45
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 9
+    menit: 10
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 3
+    menit: 25
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 6
+    menit: 40
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 8
+    menit: 55
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 11
+    menit: 35
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 7
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 2
+    menit: 45
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 4
+    menit: 30
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 5
+    menit: 55
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 9
+    menit: 15
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 8
+    menit: 20
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 3
+    menit: 25
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 6
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 10
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 11
+    menit: 35
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 12
+    menit: 50
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 4
+    menit: 45
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 1
+    menit: 10
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 2
+    menit: 50
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 4
+    menit: 40
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 9
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 5
+    menit: 35
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 8
+    menit: 55
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 10
+    menit: 25
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 7
+    menit: 30
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 6
+    menit: 15
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 5
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 4
+    menit: 15
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 2
+    menit: 20
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 11
+    menit: 10
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 12
+    menit: 15
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 9
+    menit: 15
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 11
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 11
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 1
+    menit: 45
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 3
+    menit: 40
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 5
+    menit: 30
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 6
+    menit: 50
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 8
+    menit: 15
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 9
+    menit: 55
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 7
+    menit: 45
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 6
+    menit: 30
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 5
+    menit: 40
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 1
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 2
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 3
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 4
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 5
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 6
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 7
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 8
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 9
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 10
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 11
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 12
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 12
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 1
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 2
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 3
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 4
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 5
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 6
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 7
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 8
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 9
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 10
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 11
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 12
+    menit: 0
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 1
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 2
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 3
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 4
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 5
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 6
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 7
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 8
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 9
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 10
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 11
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 0
+    jam: 12
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 1
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 2
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 3
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 4
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 5
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 6
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 7
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 8
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 9
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 10
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 11
+    menit: 5
+    sudahDipakai: 0
+  - jenis: 1
+    jam: 12
+    menit: 5
+    sudahDipakai: 0

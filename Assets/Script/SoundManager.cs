@@ -1,0 +1,48 @@
+﻿using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+using UnityEngine.Audio;
+
+public class SoundManager : MonoBehaviour
+{
+    public static SoundManager Instance;
+
+    [SerializeField]
+    private SoundLibrary sfxLibrary;
+
+    [SerializeField]
+    private AudioMixerGroup sfxMixerGroup;
+
+    private void Awake()
+    {
+        if (Instance != null)
+        {
+            Destroy(gameObject);
+        }
+        else
+        {
+            Instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+    }
+
+    public void PlaySound2D(string soundName)
+    {
+        AudioClip clip = sfxLibrary.GetClipFromName(soundName);
+        if (clip != null)
+        {
+            AudioSource source = AudioSourcePool.Instance.GetAudioSource();
+            source.transform.position = Vector3.zero; 
+            source.clip = clip;
+            source.outputAudioMixerGroup = sfxMixerGroup;
+            source.Play();
+            StartCoroutine(ReturnSourceToPool(source, clip.length));
+        }
+    }
+
+    private IEnumerator ReturnSourceToPool(AudioSource source, float duration)
+    {
+        yield return new WaitForSeconds(duration);
+        AudioSourcePool.Instance.ReturnAudioSource(source);
+    }
+}
